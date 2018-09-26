@@ -1,15 +1,15 @@
 本站已启用最新防封网址 422la.com<br>
 原有备用域名将在3天后停止访问<br>
 得得撸最新网址<br>
-最新地址一：http://www.dedeta.com<br>
-最新地址二：http://uu.dedeta.net<br>
-最新地址三：http://di.dedeta.info<br>
-备用地址四：http://kk.dedeta.org<br>
+最新地址一：http://www.dedexu.com<br>
+最新地址二：http://uu.dedexu.net<br>
+最新地址三：http://di.dedexu.info<br>
+备用地址四：http://kk.dedexu.org<br>
 你你撸最新网址<br>
-最新地址一：http://www.qunini.com<br>
-最新地址二：http:/dd.qunini.net<br>
-最新地址三：http://ss.qunini.info<br>
-备用地址四：http://mm.qunini.org<br>
+最新地址一：http://www.ninifei.com<br>
+最新地址二：http:/dd.ninifei.net<br>
+最新地址三：http://ss.ninifei.info<br>
+备用地址四：http://mm.ninifei.org<br>
 日日撸最新网址<br>
 最新地址一：http://www.lairiri.com<br>
 最新地址二：http:/zz.lairiri.net<br>
