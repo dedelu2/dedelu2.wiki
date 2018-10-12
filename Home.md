@@ -11,15 +11,15 @@
 最新地址三：http://ss.ninifei.info<br>
 备用地址四：http://mm.ninifei.org<br>
 日日撸最新网址<br>
-最新地址一：http://www.lairiri.com<br>
-最新地址二：http:/zz.lairiri.net<br>
-最新地址三：http://ss.lairiri.info<br>
-备用地址四：http://aa.lairiri.org<br>
+最新地址一：http://www.ririza.com<br>
+最新地址二：http:/zz.ririza.net<br>
+最新地址三：http://ss.ririza.info<br>
+备用地址四：http://aa.ririza.org<br>
 八妹撸最新网址<br>
-最新地址一：http://www.badise.com<br>
-最新地址二：http:/bb.badise.net<br>
-最新地址三：http://qq.badise.info<br>
-备用地址四：http://zz.badise.org<br>
+最新地址一：http://www.bagepa.com<br>
+最新地址二：http:/bb.bagepa.net<br>
+最新地址三：http://qq.bagepa.info<br>
+备用地址四：http://zz.bagepa.org<br>
 另外也可以发送邮件到 us.dedelu@gmail.com 索取最新地址。<br>
 网址导航： www.422la.com<br>
 永久发布网址请各位收藏好。<br>
