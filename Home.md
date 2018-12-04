@@ -1,4 +1,4 @@
-本站已启用最新防封网址 422la.com<br>
+本站已启用最新防封网址 717la.com<br>
 原有备用域名将在3天后停止访问<br>
 得得撸最新网址<br>
 最新地址一：http://www.dedeze.com<br>
@@ -21,7 +21,7 @@
 最新地址三：http://qq.bagepa.info<br>
 备用地址四：http://zz.bagepa.org<br>
 另外也可以发送邮件到 us.dedelu@gmail.com 索取最新地址。<br>
-网址导航： www.422la.com<br>
+网址导航： www.717la.com<br>
 永久发布网址请各位收藏好。<br>
 备用网址发布页一：https://www.emoneyspace.com/kingking8<br>
 备用网址发布页二：https://github.com/dedelu2/dedelu2/wiki<br>
