@@ -1,20 +1,20 @@
 本站已启用最新防封网址 717la.com<br>
 原有备用域名将在3天后停止访问<br>
 得得撸最新网址<br>
-最新地址一：http://www.dedeze.com<br>
-最新地址二：http://uu.dedeze.net<br>
-最新地址三：http://di.dedeze.info<br>
-备用地址四：http://kk.dedeze.org<br>
+最新地址一：http://www.dedeqi.com<br>
+最新地址二：http://uu.dedeqi.net<br>
+最新地址三：http://di.dedeqi.info<br>
+备用地址四：http://kk.dedeqi.co<br>
 你你撸最新网址<br>
 最新地址一：http://www.ninipo.com<br>
 最新地址二：http:/dd.ninipo.net<br>
 最新地址三：http://ss.ninipo.info<br>
 备用地址四：http://mm.ninipo.org<br>
 日日撸最新网址<br>
-最新地址一：http://www.ririza.com<br>
-最新地址二：http:/zz.ririza.net<br>
-最新地址三：http://ss.ririza.info<br>
-备用地址四：http://aa.ririza.org<br>
+最新地址一：http://www.ririsa.com<br>
+最新地址二：http:/zz.ririsa.net<br>
+最新地址三：http://ss.ririsa.info<br>
+备用地址四：http://aa.ririsa.org<br>
 八妹撸最新网址<br>
 最新地址一：http://www.bagepa.com<br>
 最新地址二：http:/bb.bagepa.net<br>
@@ -26,4 +26,4 @@
 备用网址发布页一：https://www.emoneyspace.com/kingking8<br>
 备用网址发布页二：https://github.com/dedelu2/dedelu2/wiki<br>
 本站网址发布器(永久有效) 欢迎各位撸友下载保存. 点我下载 请各位撸友相互告知,谢谢各位的支持!<br>
-更新时间：2018.12.20<br>
+更新时间：2019.01.13<br>
