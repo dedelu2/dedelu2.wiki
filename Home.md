@@ -23,7 +23,7 @@
 另外也可以发送邮件到 us.dedelu@gmail.com 索取最新地址。<br>
 网址导航： www.717la.com<br>
 永久发布网址请各位收藏好。<br>
-备用网址发布页一：https://www.emoneyspace.com/kingking8<br>
+备用网址发布页一：https://www.emoneyspace.com/lulu8lulu<br>
 备用网址发布页二：https://github.com/dedelu2/dedelu2/wiki<br>
 本站网址发布器(永久有效) 欢迎各位撸友下载保存. 点我下载 请各位撸友相互告知,谢谢各位的支持!<br>
 更新时间：2019.01.13<br>
